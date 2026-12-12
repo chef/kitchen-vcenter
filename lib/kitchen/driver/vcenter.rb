@@ -75,27 +75,27 @@ module Kitchen
       default_config :benchmark, false
       default_config :benchmark_file, "kitchen-vcenter.csv"
 
-      deprecate_config_for :aggressive_mode, Util.outdent!(<<-MSG)
+      deprecate_config_for :aggressive_mode, <<~MSG
         The 'aggressive_mode' setting was renamed to 'active_discovery' and
         will be removed in future versions
       MSG
-      deprecate_config_for :aggressive_os, Util.outdent!(<<-MSG)
+      deprecate_config_for :aggressive_os, <<~MSG
         The 'aggressive_os' setting was renamed to 'vm_os' and will be
         removed in future versions.
       MSG
-      deprecate_config_for :aggressive_username, Util.outdent!(<<-MSG)
+      deprecate_config_for :aggressive_username, <<~MSG
         The 'aggressive_username' setting was renamed to 'vm_username' and will
         be removed in future versions.
       MSG
-      deprecate_config_for :aggressive_password, Util.outdent!(<<-MSG)
+      deprecate_config_for :aggressive_password, <<~MSG
         The 'aggressive_password' setting was renamed to 'vm_password' and will
         be removed in future versions.
       MSG
-      deprecate_config_for :customize, Util.outdent!(<<-MSG)
+      deprecate_config_for :customize, <<~MSG
         The `customize` setting was renamed to `vm_customization` and will
         be removed in future versions.
       MSG
-      deprecate_config_for :network_name, Util.outdent!(<<-MSG)
+      deprecate_config_for :network_name, <<~MSG
         The `network_name` setting is deprecated and will be removed in the
         future version. Please use the new settings `networks` and refer
         documentation for the usage.
